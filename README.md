@@ -6,20 +6,18 @@ A refined navy blue theme with full light & dark mode support for ForumSpark for
 
 - **Navy blue colour palette** — A cohesive navy-based design for both light and dark modes
 - **Dark mode with toggle** — Built-in Alpine.js dark mode toggle injected into the user menu bar
-- **Full component coverage** — Every ForumSpark component is styled, including forums, topics, posts, profiles, conversations, moderation panels, and more
 - **Guest layout** — Dedicated dark-mode-aware layout for login/register pages
 
 ## Installation
 
-1. Create a new theme in your admin area
-2. Untoggle the option to inherit from the default theme
+1. Create a new theme in your admin area, leave Inherit Default Theme toggled on
 3. Edit the stylesheet and copy `build/theme.css` over — Admin CP / Themes / Edit Stylesheet
 4. Copy `build/guest.html` into the Guest Layout section — Admin CP / Themes / Edit Layout
 5. Copy `build/layout.html` into the Layout section — Admin CP / Themes / Edit Layout
 
 ## Theme Images
 
-Theme images can be uploaded via **Admin CP / Themes / Edit Images**. Place your custom images in the `assets/` directory for reference.
+Theme images can be uploaded via **Admin CP / Themes / Edit Images**. 
 
 To change the header logo, edit the theme layout and replace the logo area in the `<!-- HEADER -->` section with your own image tags:
 
