@@ -1,0 +1,2780 @@
+/* ============================================
+   ForumSpark Theme: Navy Blue
+   ============================================
+   A refined navy blue theme with full
+   light & dark mode support.
+   
+   Enable "Inherit Default" when using this
+   theme so base layout utilities are preserved.
+   ============================================ */
+
+/* === Light Mode Palette ===
+   Navy 950:  #0d1b2a    Navy 50:   #e8eff8
+   Navy 900:  #1b2838    Navy 25:   #f1f5fb
+   Navy 800:  #1f3044    Background:#eef2f7
+   Navy 700:  #274060    Accent:    #3b82f6
+   Navy 600:  #2f5078    Accent Dk: #2563eb
+   Navy 500:  #3b6491    Gold:      #f59e0b
+   Navy 400:  #5a88b5    Gold Dk:   #d97706
+   Navy 300:  #8ab0d4    Success:   #10b981
+   Navy 200:  #b4cfe6    Danger:    #ef4444
+   Navy 100:  #d4e3f2    Text:      #1e293b
+   ========================================== */
+
+/* === Dark Mode Palette ===
+   Navy 950:  #0a1628    Navy 50:   #e0ecf7
+   Navy 900:  #0f1d32    Accent:    #60a5fa
+   Navy 800:  #152238    Accent Lt: #38bdf8
+   Navy 700:  #1b2d4a    Gold:      #fbbf24
+   Navy 600:  #243b5e    Gold Dk:   #d97706
+   Navy 500:  #2e4a73    Success:   #34d399
+   Navy 400:  #3d6291    Danger:    #f87171
+   Navy 300:  #5a8abb    Text:      #cbd5e1
+   Navy 200:  #8db3d9    Text Muted:#7a8ba3
+   Navy 100:  #b8d1eb
+   ========================================== */
+
+
+/* ═════════════════════════════════════════════
+   LIGHT MODE (Default)
+   ═════════════════════════════════════════════ */
+
+
+/* ─────────────────────────────────────────────
+   1. BASE / GLOBAL
+   ───────────────────────────────────────────── */
+
+body {
+    background-color: #eef2f7;
+    color: #1e293b;
+}
+
+a {
+    color: #2f5078;
+}
+
+a:hover {
+    color: #3b82f6;
+}
+
+select {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+    color: #1e293b;
+}
+
+select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+textarea,
+input[type=email],
+input[type=date],
+input[type=number],
+input[type=password],
+input[type=text] {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+    color: #1e293b;
+}
+
+textarea::placeholder,
+input::placeholder {
+    color: #8ab0d4;
+}
+
+textarea:focus,
+input[type=email]:focus,
+input[type=date]:focus,
+input[type=number]:focus,
+input[type=password]:focus,
+input[type=text]:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+input[type=checkbox] {
+    background-color: #ffffff;
+    border-color: #8ab0d4;
+}
+
+input[type=checkbox]:checked {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+code {
+    background-color: #f1f5fb;
+    border-color: #d4e3f2;
+    color: #274060;
+}
+
+blockquote {
+    background-color: #f1f5fb;
+    border-color: #b4cfe6;
+}
+
+cite {
+    color: #5a88b5;
+}
+
+.input-label {
+    color: #274060;
+}
+
+.input-error {
+    color: #ef4444;
+}
+
+.copyright {
+    color: #8ab0d4;
+}
+
+hr {
+    border-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   2. USER MENU (Top Bar)
+   ───────────────────────────────────────────── */
+
+.user-menu {
+    background-color: #0d1b2a;
+}
+
+.user-menu__guest a {
+    color: #b4cfe6;
+}
+
+.user-menu__guest a:hover {
+    color: #ffffff;
+}
+
+.user-menu__trigger {
+    color: #b4cfe6;
+}
+
+.user-menu .dropdown__trigger {
+    background-color: transparent;
+    color: #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   2b. DARK MODE TOGGLE (in User Menu)
+   ───────────────────────────────────────────── */
+
+.dark-mode-toggle {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    padding: 0.375rem 0;
+    margin-right: 0.75rem;
+    color: #8ab0d4;
+    transition: color 0.15s ease;
+}
+
+.dark-mode-toggle:hover {
+    color: #ffffff;
+}
+
+.dark-mode-toggle__checkbox {
+    display: none;
+}
+
+.dark-mode-toggle .icon {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* In light mode: show moon, hide sun */
+.dark-mode-toggle__moon {
+    display: inline-block;
+}
+
+.dark-mode-toggle__sun {
+    display: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   3. PAGE HEADER (Logo Area)
+   ───────────────────────────────────────────── */
+
+.page-header {
+    background: linear-gradient(to bottom, #1b2838, #274060);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+
+/* ─────────────────────────────────────────────
+   4. NAVIGATION
+   ───────────────────────────────────────────── */
+
+.sub-menu {
+    background-color: #2f5078;
+}
+
+.nav-link {
+    color: #d4e3f2;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-link-active {
+    background-color: #eef2f7;
+    color: #2f5078;
+    font-weight: bold;
+}
+
+.responsive-nav__link {
+    color: #d4e3f2;
+}
+
+.responsive-nav__link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.responsive-nav__link--active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* ─────────────────────────────────────────────
+   5. BREADCRUMBS
+   ───────────────────────────────────────────── */
+
+.breadcrumbs {
+    background-color: #d4e3f2;
+    color: #274060;
+}
+
+.breadcrumbs a {
+    color: #274060;
+}
+
+.breadcrumbs a:hover {
+    color: #3b82f6;
+}
+
+.breadcrumbs__divider {
+    color: #8ab0d4;
+}
+
+
+/* ─────────────────────────────────────────────
+   6. PANELS (Primary)
+   ───────────────────────────────────────────── */
+
+.panel {
+    background-color: #f1f5fb;
+}
+
+.panel .panel__title {
+    background: linear-gradient(to bottom, #274060, #2f5078);
+    border-color: #2f5078;
+    color: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.panel .panel__title h2 {
+    color: #ffffff;
+}
+
+.panel .panel__title a:not(.btn) {
+    color: #b4cfe6;
+}
+
+.panel .panel__title a:not(.btn):hover {
+    color: #ffffff;
+}
+
+.panel .panel__content {
+    border-color: #b4cfe6;
+    background-color: #f1f5fb;
+}
+
+.panel .panel__content--flush {
+    background-color: #f1f5fb;
+}
+
+.panel .panel__section {
+    background-color: #e8eff8;
+}
+
+.panel .panel__footer {
+    background: linear-gradient(to top, #d4e3f2, #e8eff8);
+    border-color: #b4cfe6;
+    border-bottom-color: #2f5078;
+}
+
+.panel .panel__sub-header {
+    background-color: #e8eff8;
+    color: #5a88b5;
+}
+
+.panel .panel__actions {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   6b. PANELS (Secondary)
+   ───────────────────────────────────────────── */
+
+.panel--secondary .panel__title {
+    background: linear-gradient(to bottom, #1f3044, #274060);
+    border-color: #274060;
+}
+
+.panel--secondary .panel__content {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+}
+
+.panel--secondary .panel__footer {
+    border-bottom-color: #274060;
+}
+
+
+/* ─────────────────────────────────────────────
+   7. FORUM LIST
+   ───────────────────────────────────────────── */
+
+.forum {
+    background-color: #f1f5fb;
+}
+
+.forum + .forum {
+    border-top: 1px solid #d4e3f2;
+}
+
+.forum__marker {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.forum__marker-responsive {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.forum__name > a {
+    color: #274060;
+}
+
+.forum__name > a:hover {
+    color: #3b82f6;
+}
+
+.forum__description {
+    color: #5a88b5;
+}
+
+.forum__info {
+    border-color: #d4e3f2;
+}
+
+.forum__last {
+    background-color: #e8eff8;
+}
+
+.forum__stats {
+    border-color: #d4e3f2;
+}
+
+.forum__stats > div {
+    color: #5a88b5;
+    background-color: #f1f5fb;
+}
+
+.forum__subforums {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.last-post__title {
+    color: #274060;
+}
+
+.last-post__meta {
+    color: #5a88b5;
+}
+
+.active-users {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+    color: #5a88b5;
+}
+
+
+/* ─────────────────────────────────────────────
+   8. TOPIC LIST
+   ───────────────────────────────────────────── */
+
+.topic-row {
+    background-color: #f1f5fb;
+}
+
+.topic-row + .topic-row {
+    border-top: 1px solid #d4e3f2;
+}
+
+.topic-row--unread .topic-row__name a {
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.topic-row__name a {
+    color: #274060;
+}
+
+.topic-row__name a:hover {
+    color: #3b82f6;
+}
+
+.topic-row__name .description {
+    color: #8ab0d4;
+}
+
+.topic-row__author {
+    color: #5a88b5;
+    border-color: #d4e3f2;
+}
+
+.topic-row__details {
+    border-color: #d4e3f2;
+}
+
+.topic-row__details .replies,
+.topic-row__details .views {
+    color: #5a88b5;
+    background-color: #f1f5fb;
+}
+
+.topic-row__details .last-post {
+    background-color: #e8eff8;
+}
+
+.topic-row__badges {
+    color: #5a88b5;
+}
+
+.sub-header {
+    background-color: #e8eff8;
+    color: #5a88b5;
+}
+
+.topic-marker--read {
+    color: #8ab0d4;
+}
+
+.topic-marker--unread {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   9. POSTS / REPLIES
+   ───────────────────────────────────────────── */
+
+.topic .replies {
+    background-color: #f1f5fb;
+    border-color: #d4e3f2;
+}
+
+.reply .reply__details {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.reply:not(.approval-required) .reply__details {
+    background-color: #e8eff8;
+}
+
+.reply .reply__details__info {
+    color: #8ab0d4;
+}
+
+.reply .reply__main {
+    background-color: #f1f5fb;
+    border-color: #d4e3f2;
+}
+
+.reply .reply__user {
+    border-color: #d4e3f2;
+}
+
+.reply .reply__content {
+    color: #1e293b;
+}
+
+.reply__actions {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.reply__actions a,
+.reply__actions button {
+    color: #5a88b5;
+}
+
+.reply__actions a:hover,
+.reply__actions button:hover {
+    color: #3b82f6;
+}
+
+.separator {
+    background: linear-gradient(to bottom, #d4e3f2, #e8eff8);
+}
+
+.editby {
+    color: #8ab0d4;
+}
+
+.approval-required,
+.topic-row.approval-required {
+    background-color: #fef3c7;
+}
+
+.signature {
+    border-color: #d4e3f2;
+    color: #5a88b5;
+}
+
+.quick-reply__user {
+    border-color: #d4e3f2;
+}
+
+.quick-reply__actions {
+    border-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   10. BUTTONS
+   ───────────────────────────────────────────── */
+
+.btn-primary {
+    background: linear-gradient(to bottom, #f59e0b, #d97706);
+    border-color: #d97706;
+    color: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.btn-primary:hover {
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background: linear-gradient(to bottom, #f1f5fb, #e8eff8);
+    border-color: #b4cfe6;
+    color: #274060;
+}
+
+.btn-secondary:hover {
+    color: #1e293b;
+    border-color: #8ab0d4;
+}
+
+.btn-danger {
+    background: linear-gradient(to bottom, #ef4444, #dc2626);
+    border-color: #dc2626;
+}
+
+.btn-success {
+    background: linear-gradient(to bottom, #10b981, #059669);
+    border-color: #059669;
+}
+
+
+/* ─────────────────────────────────────────────
+   11. BADGES & LABELS
+   ───────────────────────────────────────────── */
+
+.badge {
+    background-color: #d4e3f2;
+    color: #274060;
+}
+
+.label {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+    color: #274060;
+}
+
+
+/* ─────────────────────────────────────────────
+   12. PAGINATION
+   ───────────────────────────────────────────── */
+
+.pagination-link {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+    color: #5a88b5;
+}
+
+a.pagination-link:hover {
+    background-color: #e8eff8;
+    color: #3b82f6;
+}
+
+.pagination-link--current {
+    background-color: #e8eff8;
+    color: #274060;
+    border-color: #8ab0d4;
+    font-weight: 600;
+}
+
+
+/* ─────────────────────────────────────────────
+   13. DROPDOWN
+   ───────────────────────────────────────────── */
+
+.dropdown__trigger {
+    background-color: transparent;
+    color: #274060;
+}
+
+.dropdown__content {
+    background-color: #ffffff;
+    border: 1px solid #b4cfe6;
+    box-shadow: 0 10px 25px rgba(13, 27, 42, 0.12);
+}
+
+div.dropdown .dropdown__content a.dropdown__link {
+    color: #1e293b;
+}
+
+div.dropdown .dropdown__content a.dropdown__link:hover {
+    background-color: #e8eff8;
+    color: #3b82f6;
+}
+
+.dropdown__separator {
+    background-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   14. NOTIFICATIONS
+   ───────────────────────────────────────────── */
+
+.notifications .dropdown__content {
+    background-color: #f1f5fb;
+}
+
+.notification {
+    background-color: #f1f5fb;
+    color: #274060;
+}
+
+.notification:hover {
+    background-color: #e8eff8;
+}
+
+.notification__meta {
+    color: #8ab0d4;
+}
+
+.notifications__actions {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+    color: #5a88b5;
+}
+
+.notifications__list {
+    border-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   15. SHOUTBOX
+   ───────────────────────────────────────────── */
+
+.shoutbox {
+    background-color: #f1f5fb;
+}
+
+.shoutbox__message__actions > span {
+    color: #8ab0d4;
+}
+
+.shoutbox-input-container {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.shoutbox-input {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+}
+
+.shoutbox-input__actions .icon {
+    color: #8ab0d4;
+}
+
+.shoutbox-input__actions button:hover .icon {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   16. REACTIONS
+   ───────────────────────────────────────────── */
+
+.reactions__reaction {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+    color: #274060;
+}
+
+.reactions__reaction--reacted {
+    background-color: #dbeafe;
+    border-color: #3b82f6;
+}
+
+.reaction-picker__toggle {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+    color: #8ab0d4;
+}
+
+.reaction-picker__panel {
+    background-color: #ffffff;
+    border: 1px solid #b4cfe6;
+}
+
+.reaction-picker__reaction {
+    background-color: #e8eff8;
+}
+
+.reaction-picker__reaction:hover {
+    background-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   17. SPOILER
+   ───────────────────────────────────────────── */
+
+.spoiler-header {
+    background: linear-gradient(to bottom, #274060, #2f5078);
+    border-color: #274060;
+    color: #ffffff;
+}
+
+.spoiler-content {
+    background-color: #f1f5fb;
+    border-color: #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   18. POLL
+   ───────────────────────────────────────────── */
+
+.poll .option__label {
+    background-color: #e8eff8;
+    color: #274060;
+}
+
+.progress-bar-container {
+    background-color: #d4e3f2;
+}
+
+.progress-bar {
+    background: linear-gradient(to bottom, #3b82f6, #2f5078);
+    border-color: #3b82f6;
+}
+
+.poll .option__percent {
+    color: #5a88b5;
+}
+
+
+/* ─────────────────────────────────────────────
+   19. BEST ANSWER
+   ───────────────────────────────────────────── */
+
+.best-answer {
+    background-color: #ecfdf5;
+    border-color: #10b981;
+    color: #065f46;
+}
+
+
+/* ─────────────────────────────────────────────
+   20. ALERTS
+   ───────────────────────────────────────────── */
+
+.alert {
+    background-color: #e8eff8;
+    border-color: #b4cfe6;
+    color: #274060;
+}
+
+.alert--notice {
+    background-color: #fef3c7;
+    border-color: #f59e0b;
+    color: #92400e;
+}
+
+.alert--success {
+    background-color: #ecfdf5;
+    border-color: #10b981;
+    color: #065f46;
+}
+
+
+/* ─────────────────────────────────────────────
+   21. MINI PROFILE
+   ───────────────────────────────────────────── */
+
+.usertitle {
+    color: #5a88b5;
+}
+
+.mini-profile {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.mini-profile dt {
+    color: #274060;
+}
+
+.mini-profile dd {
+    color: #5a88b5;
+}
+
+span.username,
+a.username {
+    color: #2f5078;
+}
+
+
+/* ─────────────────────────────────────────────
+   22. MEMBER TOOLTIP
+   ───────────────────────────────────────────── */
+
+.member-tooltip {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+    box-shadow: 0 10px 25px rgba(13, 27, 42, 0.15);
+}
+
+.member-tooltip__details {
+    background-color: #ffffff;
+}
+
+.member-tooltip__actions {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.member-tooltip__actions a {
+    color: #274060;
+}
+
+.member-tooltip__actions a:hover {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   23. PROFILE PAGE
+   ───────────────────────────────────────────── */
+
+.profile-grid > div:first-child {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+    color: #274060;
+}
+
+.profile-grid > div:last-child:not(.item-list) {
+    background-color: #f1f5fb;
+}
+
+
+/* ─────────────────────────────────────────────
+   24. DATA GRID
+   ───────────────────────────────────────────── */
+
+.data-grid {
+    border-color: #d4e3f2;
+}
+
+.data-grid__header {
+    background: linear-gradient(to bottom, #d4e3f2, #e8eff8);
+    color: #5a88b5;
+}
+
+.data-grid__row > div {
+    background-color: #f1f5fb;
+}
+
+.data-grid__row + .data-grid__row > div {
+    border-top: 1px solid #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   25. FORM ROW (Settings)
+   ───────────────────────────────────────────── */
+
+.formrow {
+    background-color: #f1f5fb;
+    border-color: #d4e3f2;
+}
+
+.formrow > div:first-child {
+    background-color: #e8eff8;
+}
+
+.formrow > div:last-child {
+    background-color: #f1f5fb;
+}
+
+
+/* ─────────────────────────────────────────────
+   26. MODERATED POSTS
+   ───────────────────────────────────────────── */
+
+.moderated-post__details > div {
+    background-color: #e8eff8;
+}
+
+.moderated-post__reason {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.moderated-post__content {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+.moderated-post__meta {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   27. MODERATOR ACTIONS
+   ───────────────────────────────────────────── */
+
+.moderator-actions {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   28. EDITOR
+   ───────────────────────────────────────────── */
+
+.editor-emoticons {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+}
+
+.editor-emoticons__header {
+    background-color: #e8eff8;
+    border-color: #d4e3f2;
+    color: #5a88b5;
+}
+
+.editor-preview {
+    border-color: #b4cfe6;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+
+/* ─────────────────────────────────────────────
+   29. SEARCH
+   ───────────────────────────────────────────── */
+
+.search-input {
+    background-color: #f1f5fb;
+}
+
+
+/* ─────────────────────────────────────────────
+   30. MODAL
+   ───────────────────────────────────────────── */
+
+.modal-backdrop > div {
+    background-color: #0d1b2a;
+    opacity: 0.5;
+}
+
+.modal-container {
+    background-color: #ffffff;
+    border: 1px solid #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   31. SWITCH (Toggle)
+   ───────────────────────────────────────────── */
+
+.switch--active {
+    background-color: #3b82f6;
+}
+
+.switch--inactive {
+    background-color: #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   32. GUEST / AUTH LAYOUT
+   ───────────────────────────────────────────── */
+
+.guest-layout {
+    background-color: #eef2f7;
+}
+
+.guest-layout__container {
+    background-color: #ffffff;
+    border: 1px solid #d4e3f2;
+    border-radius: 0.5rem;
+}
+
+
+/* ─────────────────────────────────────────────
+   33. BOARD ACTIONS BAR
+   ───────────────────────────────────────────── */
+
+.board-actions {
+    color: #5a88b5;
+}
+
+.board-actions__time a {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   34. COOKIE CONSENT
+   ───────────────────────────────────────────── */
+
+.cookie-consent__inner {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+}
+
+.cookie-consent__title {
+    color: #274060;
+}
+
+.cookie-consent__description {
+    color: #5a88b5;
+}
+
+.cookie-consent__btn--accept {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.cookie-consent__btn--reject {
+    background-color: #e8eff8;
+    color: #274060;
+}
+
+.cookie-consent__option {
+    background-color: #f1f5fb;
+}
+
+
+/* ─────────────────────────────────────────────
+   35. STATS LINKS
+   ───────────────────────────────────────────── */
+
+.stats-links {
+    color: #5a88b5;
+}
+
+.stats-links__divider {
+    color: #d4e3f2;
+}
+
+.stats-links a {
+    color: #274060;
+}
+
+.stats-links a:hover {
+    color: #3b82f6;
+}
+
+
+/* ─────────────────────────────────────────────
+   36. BOARD STATS PANEL
+   ───────────────────────────────────────────── */
+
+.stats {
+    background-color: #f1f5fb;
+    color: #274060;
+}
+
+.stats-users {
+    background-color: #f1f5fb;
+}
+
+.stats-users__userlist {
+    background-color: #f1f5fb;
+}
+
+.stats-users__groups {
+    border-color: #d4e3f2;
+    background-color: #f1f5fb;
+}
+
+.panel--board-stats .panel__content,
+.panel--users-online .panel__content,
+.panel--recently-online .panel__content {
+    background-color: #f1f5fb;
+}
+
+.panel--board-stats .panel__sub-header,
+.panel--users-online .panel__sub-header,
+.panel--recently-online .panel__sub-header {
+    border-bottom: 1px solid #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   37. CONVERSATIONS
+   ───────────────────────────────────────────── */
+
+.conversation {
+    background-color: #f1f5fb;
+}
+
+.conversation-item {
+    background-color: #f1f5fb;
+}
+
+.conversation-item--current {
+    background-color: #dbeafe;
+}
+
+
+/* ─────────────────────────────────────────────
+   38. WELCOME MESSAGE
+   ───────────────────────────────────────────── */
+
+.welcome-message {
+    background-color: #ffffff;
+    border-color: #b4cfe6;
+}
+
+
+/* ─────────────────────────────────────────────
+   39. ALERT BANNER
+   ───────────────────────────────────────────── */
+
+.alert-banner {
+    background-color: #274060;
+    color: #ffffff;
+}
+
+
+/* ─────────────────────────────────────────────
+   40. SKIP LINKS
+   ───────────────────────────────────────────── */
+
+.skip-link {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.skip-link:focus {
+    background-color: #2563eb;
+}
+
+
+/* ─────────────────────────────────────────────
+   41. MULTIQUOTE
+   ───────────────────────────────────────────── */
+
+.quotes-list__row {
+    background-color: #e8eff8;
+}
+
+.quote-author {
+    color: #274060;
+}
+
+
+/* ─────────────────────────────────────────────
+   42. PROSE / POST CONTENT
+   ───────────────────────────────────────────── */
+
+.content {
+    --tw-prose-body: #1e293b;
+    --tw-prose-headings: #0d1b2a;
+    --tw-prose-lead: #274060;
+    --tw-prose-links: #2f5078;
+    --tw-prose-bold: #0d1b2a;
+    --tw-prose-counters: #5a88b5;
+    --tw-prose-bullets: #8ab0d4;
+    --tw-prose-hr: #d4e3f2;
+    --tw-prose-quotes: #274060;
+    --tw-prose-quote-borders: #b4cfe6;
+    --tw-prose-captions: #5a88b5;
+    --tw-prose-code: #274060;
+    --tw-prose-pre-code: #1e293b;
+    --tw-prose-pre-bg: #e8eff8;
+    --tw-prose-th-borders: #b4cfe6;
+    --tw-prose-td-borders: #d4e3f2;
+}
+
+
+/* ─────────────────────────────────────────────
+   43. EMPTY STATES
+   ───────────────────────────────────────────── */
+
+.empty-message {
+    background-color: #e8eff8;
+    color: #8ab0d4;
+}
+
+
+/* ─────────────────────────────────────────────
+   44. ITEM / OPTION LISTS
+   ───────────────────────────────────────────── */
+
+.item-list {
+    border-color: #d4e3f2;
+}
+
+
+/* ═════════════════════════════════════════════
+   DARK MODE (.dark on <body>)
+   ═════════════════════════════════════════════ */
+
+
+/* ─────────────────────────────────────────────
+   D1. BASE / GLOBAL — DARK
+   ───────────────────────────────────────────── */
+
+.dark {
+    background-color: #0a1628;
+    color: #cbd5e1;
+}
+
+.dark a {
+    color: #60a5fa;
+}
+
+.dark a:hover {
+    color: #38bdf8;
+}
+
+.dark select {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #cbd5e1;
+}
+
+.dark select:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.25);
+}
+
+.dark textarea,
+.dark input[type=email],
+.dark input[type=date],
+.dark input[type=number],
+.dark input[type=password],
+.dark input[type=text] {
+    background-color: #0f1d32;
+    border-color: #243b5e;
+    color: #cbd5e1;
+}
+
+.dark textarea::placeholder,
+.dark input::placeholder {
+    color: #3d6291;
+}
+
+.dark textarea:focus,
+.dark input[type=email]:focus,
+.dark input[type=date]:focus,
+.dark input[type=number]:focus,
+.dark input[type=password]:focus,
+.dark input[type=text]:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.25);
+}
+
+.dark input[type=checkbox] {
+    background-color: #152238;
+    border-color: #3d6291;
+}
+
+.dark input[type=checkbox]:checked {
+    background-color: #60a5fa;
+    border-color: #60a5fa;
+}
+
+.dark code {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #8db3d9;
+}
+
+.dark blockquote {
+    background-color: #152238;
+    border-color: #243b5e;
+}
+
+.dark cite {
+    color: #7a8ba3;
+}
+
+.dark .input-label {
+    color: #b8d1eb;
+}
+
+.dark .input-error {
+    color: #f87171;
+}
+
+.dark .copyright {
+    color: #3d6291;
+}
+
+.dark hr {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D2. USER MENU — DARK
+   ───────────────────────────────────────────── */
+
+.dark .user-menu {
+    background-color: #070e1a;
+    border-bottom: 1px solid #152238;
+}
+
+.dark .user-menu__guest a {
+    color: #8db3d9;
+}
+
+.dark .user-menu__guest a:hover {
+    color: #ffffff;
+}
+
+.dark .user-menu__trigger {
+    color: #8db3d9;
+}
+
+.dark .user-menu .dropdown__trigger {
+    background-color: transparent;
+    color: #8db3d9;
+}
+
+
+/* ─────────────────────────────────────────────
+   D2b. DARK MODE TOGGLE — DARK
+   ───────────────────────────────────────────── */
+
+.dark .dark-mode-toggle {
+    color: #5a8abb;
+}
+
+.dark .dark-mode-toggle:hover {
+    color: #fbbf24;
+}
+
+/* In dark mode: show sun, hide moon */
+.dark .dark-mode-toggle__moon {
+    display: none;
+}
+
+.dark .dark-mode-toggle__sun {
+    display: inline-block;
+}
+
+
+/* ─────────────────────────────────────────────
+   D3. PAGE HEADER — DARK
+   ───────────────────────────────────────────── */
+
+.dark .page-header {
+    background: linear-gradient(to bottom, #0f1d32, #152238);
+    box-shadow: inset 0 1px 0 rgba(96, 165, 250, 0.1);
+}
+
+
+/* ─────────────────────────────────────────────
+   D4. NAVIGATION — DARK
+   ───────────────────────────────────────────── */
+
+.dark .sub-menu {
+    background-color: #152238;
+    border-bottom: 1px solid #243b5e;
+}
+
+.dark .nav-link {
+    color: #8db3d9;
+}
+
+.dark .nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(96, 165, 250, 0.1);
+}
+
+.dark .nav-link-active {
+    background-color: #0a1628;
+    color: #60a5fa;
+}
+
+.dark .responsive-nav__link {
+    color: #8db3d9;
+}
+
+.dark .responsive-nav__link:hover {
+    color: #ffffff;
+    background-color: rgba(96, 165, 250, 0.1);
+}
+
+.dark .responsive-nav__link--active {
+    color: #60a5fa;
+    background-color: rgba(96, 165, 250, 0.08);
+}
+
+
+/* ─────────────────────────────────────────────
+   D5. BREADCRUMBS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .breadcrumbs {
+    background-color: #0f1d32;
+    border: 1px solid #1b2d4a;
+    color: #7a8ba3;
+}
+
+.dark .breadcrumbs a {
+    color: #8db3d9;
+}
+
+.dark .breadcrumbs a:hover {
+    color: #60a5fa;
+}
+
+.dark .breadcrumbs__divider {
+    color: #3d6291;
+}
+
+
+/* ─────────────────────────────────────────────
+   D6. PANELS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .panel {
+    background-color: #0f1d32;
+}
+
+.dark .panel .panel__title {
+    background: linear-gradient(to bottom, #1b2d4a, #152238);
+    border-color: #243b5e;
+    color: #e0ecf7;
+    box-shadow: inset 0 1px 0 rgba(96, 165, 250, 0.15);
+}
+
+.dark .panel .panel__title h2 {
+    color: #e0ecf7;
+}
+
+.dark .panel .panel__title a:not(.btn) {
+    color: #60a5fa;
+}
+
+.dark .panel .panel__title a:not(.btn):hover {
+    color: #38bdf8;
+}
+
+.dark .panel .panel__content {
+    border-color: #1b2d4a;
+    background-color: #0f1d32;
+}
+
+.dark .panel .panel__content--flush {
+    background-color: #0f1d32;
+}
+
+.dark .panel .panel__section {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .panel .panel__footer {
+    background: linear-gradient(to top, #152238, #0f1d32);
+    border-color: #1b2d4a;
+    border-bottom-color: #60a5fa;
+    box-shadow: none;
+}
+
+.dark .panel .panel__sub-header {
+    background-color: #152238;
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+.dark .panel .panel__actions {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+/* Secondary — Dark */
+.dark .panel--secondary .panel__title {
+    background: linear-gradient(to bottom, #1e3a5f, #162d4a);
+    border-color: #2e4a73;
+    box-shadow: none;
+}
+
+.dark .panel--secondary .panel__content {
+    background-color: #0f1d32;
+    border-color: #1b2d4a;
+}
+
+.dark .panel--secondary .panel__footer {
+    border-bottom-color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D7. FORUM LIST — DARK
+   ───────────────────────────────────────────── */
+
+/* Override divide-primary-100 on category panel content */
+.dark .category .panel__content > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .forum {
+    background-color: #111e30;
+}
+
+.dark .forum + .forum {
+    border-top-color: #1b2d4a;
+}
+
+.dark .forum__marker {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .forum__marker-responsive {
+    background-color: #60a5fa;
+    color: #0a1628;
+}
+
+.dark .forum__name > a {
+    color: #60a5fa;
+}
+
+.dark .forum__name > a:hover {
+    color: #38bdf8;
+}
+
+.dark .forum__description {
+    color: #7a8ba3;
+}
+
+.dark .forum__info {
+    border-color: #1b2d4a;
+}
+
+.dark .forum__last {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .forum__stats {
+    border-color: #1b2d4a;
+}
+
+.dark .forum__stats > div {
+    color: #7a8ba3;
+    background-color: #111e30;
+    border-color: #1b2d4a;
+}
+
+.dark .forum__subforums {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .last-post__title {
+    color: #b8d1eb;
+}
+
+.dark .last-post__meta {
+    color: #7a8ba3;
+}
+
+.dark .active-users {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D8. TOPIC LIST — DARK
+   ───────────────────────────────────────────── */
+
+.dark .topic-row {
+    background-color: #111e30;
+    box-shadow: none;
+}
+
+.dark .topic-row + .topic-row {
+    border-top-color: #1b2d4a;
+}
+
+.dark .topic-row--unread .topic-row__name a {
+    color: #e0ecf7;
+}
+
+.dark .topic-row__name a {
+    color: #8db3d9;
+}
+
+.dark .topic-row__name a:hover {
+    color: #60a5fa;
+}
+
+.dark .topic-row__name .description {
+    color: #3d6291;
+}
+
+.dark .topic-row__name .author,
+.dark .topic-row__details .last-post .time {
+    color: #3d6291;
+}
+
+.dark .topic-row__author {
+    color: #7a8ba3;
+    border-color: #1b2d4a;
+}
+
+.dark .topic-row__details {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-x between topic detail columns */
+.dark .topic-row__details > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .topic-row__details .replies,
+.dark .topic-row__details .views {
+    color: #7a8ba3;
+    background-color: #111e30;
+}
+
+.dark .topic-row__details .last-post {
+    background-color: #152238;
+}
+
+.dark .topic-row__badges {
+    color: #7a8ba3;
+}
+
+.dark .sub-header {
+    background-color: #152238;
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+.dark .topic-marker--read {
+    color: #3d6291;
+}
+
+.dark .topic-marker--unread {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D9. POSTS / REPLIES — DARK
+   ───────────────────────────────────────────── */
+
+.dark .topic .replies {
+    background-color: #0f1d32;
+    border-color: #1b2d4a;
+}
+
+/* Override divide-y divide-primary-100 between replies */
+.dark .topic .replies > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .reply .reply__details {
+    background-color: #152238;
+    border-color: #1b2d4a;
+}
+
+.dark .reply:not(.approval-required) .reply__details {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .reply .reply__details__info {
+    color: #3d6291;
+}
+
+.dark .reply .reply__row > div {
+    border-color: #1b2d4a;
+}
+
+.dark .reply .reply__main {
+    background-color: #111e30;
+    border-color: #1b2d4a;
+}
+
+.dark .reply .reply__user {
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .reply .reply__content {
+    color: #cbd5e1;
+    box-shadow: none;
+}
+
+.dark .reply__actions {
+    background-color: #152238;
+    border-color: #1b2d4a;
+}
+
+.dark .reply__actions > div:first-child {
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .reply__actions > div:last-child {
+    box-shadow: none;
+}
+
+.dark .reply__actions a,
+.dark .reply__actions button {
+    color: #7a8ba3;
+}
+
+.dark .reply__actions a:hover,
+.dark .reply__actions button:hover {
+    color: #60a5fa;
+}
+
+.dark .separator {
+    background: linear-gradient(to bottom, #1b2d4a, #152238);
+    box-shadow: none;
+}
+
+.dark .editby {
+    color: #3d6291;
+}
+
+.dark .approval-required,
+.dark .topic-row.approval-required {
+    background-color: rgba(251, 191, 36, 0.08);
+    box-shadow: none;
+}
+
+.dark .signature {
+    border-color: #1b2d4a;
+    color: #7a8ba3;
+}
+
+.dark .quick-reply__user {
+    border-color: #1b2d4a;
+}
+
+.dark .quick-reply__actions {
+    border-color: #1b2d4a;
+}
+
+/* Override topic-actions divide-x */
+.dark .topic-actions > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D10. BUTTONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .btn-primary {
+    background: linear-gradient(to bottom, #fbbf24, #d97706);
+    border-color: #d97706;
+    color: #0a1628;
+    box-shadow: none;
+}
+
+.dark .btn-primary:hover {
+    color: #0a1628;
+}
+
+.dark .btn-secondary {
+    background: linear-gradient(to bottom, #1b2d4a, #152238);
+    border-color: #243b5e;
+    color: #8db3d9;
+    box-shadow: none;
+}
+
+.dark .btn-secondary:hover {
+    color: #e0ecf7;
+    border-color: #3d6291;
+}
+
+.dark .btn.btn--social {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #8db3d9;
+    box-shadow: none;
+}
+
+.dark .btn-danger {
+    background: linear-gradient(to bottom, #dc2626, #b91c1c);
+    border-color: #7f1d1d;
+    color: #fef2f2;
+    box-shadow: none;
+}
+
+.dark .btn-success {
+    background: linear-gradient(to bottom, #059669, #047857);
+    border-color: #064e3b;
+    color: #ecfdf5;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D11. BADGES & LABELS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .badge {
+    background-color: #1b2d4a;
+    color: #8db3d9;
+    border: 1px solid #243b5e;
+}
+
+.dark .label {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #8db3d9;
+}
+
+
+/* ─────────────────────────────────────────────
+   D12. PAGINATION — DARK
+   ───────────────────────────────────────────── */
+
+.dark .pagination-link {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #8db3d9;
+}
+
+.dark a.pagination-link:hover {
+    background-color: #1b2d4a;
+    color: #60a5fa;
+}
+
+.dark .pagination-link--current {
+    background-color: #1b2d4a;
+    color: #60a5fa;
+    border-color: #3d6291;
+}
+
+
+/* ─────────────────────────────────────────────
+   D13. DROPDOWN — DARK
+   ───────────────────────────────────────────── */
+
+.dark .dropdown__trigger {
+    background-color: transparent;
+    color: #8db3d9;
+}
+
+.dark .dropdown__content {
+    background-color: #152238;
+    border: 1px solid #243b5e;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.dark div.dropdown .dropdown__content a.dropdown__link {
+    color: #cbd5e1;
+}
+
+.dark div.dropdown .dropdown__content a.dropdown__link:hover {
+    background-color: #1b2d4a;
+    color: #60a5fa;
+}
+
+.dark .dropdown__separator {
+    background-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D14. NOTIFICATIONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .notifications .dropdown__content {
+    background-color: #0f1d32;
+}
+
+.dark .notification {
+    background-color: #0f1d32;
+    color: #8db3d9;
+}
+
+.dark .notification:hover {
+    background-color: #152238;
+}
+
+.dark .notification__meta {
+    color: #3d6291;
+}
+
+.dark .notifications__actions {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+.dark .notifications__list {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-y divide-primary-200 between notifications */
+.dark .notifications__list > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D15. SHOUTBOX — DARK
+   ───────────────────────────────────────────── */
+
+.dark .shoutbox {
+    background-color: #0f1d32;
+}
+
+.dark .shoutbox__message__actions > span {
+    color: #3d6291;
+}
+
+.dark .shoutbox-input-container {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .shoutbox-input {
+    background-color: #0f1d32;
+    border-color: #243b5e;
+}
+
+.dark .shoutbox-input__actions .icon {
+    color: #3d6291;
+}
+
+.dark .shoutbox-input__actions button:hover .icon {
+    color: #60a5fa;
+}
+
+/* Conversation (mirrors shoutbox structure) */
+.dark .conversation__message__actions {
+    color: #3d6291;
+}
+
+.dark .conversation__message__actions > span {
+    color: #3d6291;
+}
+
+.dark .conversation-input {
+    background-color: #0f1d32;
+    border-color: #243b5e;
+}
+
+.dark .conversation-input__actions .icon {
+    color: #3d6291;
+}
+
+.dark .conversation-input__actions button:hover .icon {
+    color: #60a5fa;
+}
+
+.dark .shoutbox__message__actions {
+    color: #3d6291;
+}
+
+
+/* ─────────────────────────────────────────────
+   D16. REACTIONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .reactions__reaction {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #8db3d9;
+}
+
+.dark .reactions__reaction--reacted {
+    background-color: rgba(96, 165, 250, 0.1);
+    border-color: #3d6291;
+}
+
+.dark .reaction-picker__toggle {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #3d6291;
+}
+
+.dark .reaction-picker__panel {
+    background-color: #152238;
+    border: 1px solid #243b5e;
+}
+
+.dark .reaction-picker__reaction {
+    background-color: #1b2d4a;
+}
+
+.dark .reaction-picker__reaction:hover {
+    background-color: #243b5e;
+}
+
+
+/* ─────────────────────────────────────────────
+   D17. SPOILER — DARK
+   ───────────────────────────────────────────── */
+
+.dark .spoiler-header {
+    background: linear-gradient(to bottom, #1b2d4a, #152238);
+    border-color: #243b5e;
+    color: #60a5fa;
+    box-shadow: none;
+}
+
+.dark .spoiler-content {
+    background-color: #0f1d32;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D18. POLL — DARK
+   ───────────────────────────────────────────── */
+
+.dark .poll .option__label {
+    background-color: #152238;
+    color: #b8d1eb;
+    box-shadow: none;
+}
+
+/* Override divide-x between poll columns */
+.dark .poll .option > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .progress-bar-container {
+    background-color: #1b2d4a;
+}
+
+.dark .progress-bar {
+    background: linear-gradient(to bottom, #60a5fa, #3d6291);
+    border-color: #60a5fa;
+    box-shadow: none;
+}
+
+.dark .poll .option__percent {
+    color: #7a8ba3;
+}
+
+
+/* ─────────────────────────────────────────────
+   D19. BEST ANSWER — DARK
+   ───────────────────────────────────────────── */
+
+.dark .best-answer {
+    background-color: rgba(52, 211, 153, 0.08);
+    border-color: #10b981;
+    color: #34d399;
+}
+
+
+/* ─────────────────────────────────────────────
+   D20. ALERTS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .alert {
+    background-color: #152238;
+    border-color: #243b5e;
+    color: #cbd5e1;
+}
+
+.dark .alert--notice {
+    background-color: rgba(251, 191, 36, 0.08);
+    border-color: #d97706;
+    color: #fbbf24;
+}
+
+.dark .alert--success {
+    background-color: rgba(52, 211, 153, 0.08);
+    border-color: #10b981;
+    color: #34d399;
+}
+
+
+/* ─────────────────────────────────────────────
+   D21. MINI PROFILE — DARK
+   ───────────────────────────────────────────── */
+
+.dark .usertitle {
+    color: #7a8ba3;
+}
+
+.dark .mini-profile {
+    background-color: #152238;
+    border-color: #1b2d4a;
+}
+
+.dark .mini-profile dt {
+    color: #b8d1eb;
+}
+
+.dark .mini-profile dd {
+    color: #7a8ba3;
+}
+
+.dark .panel--user-profile .mini-profile {
+    background-color: #0f1d32;
+}
+
+.dark span.username,
+.dark a.username {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D22. MEMBER TOOLTIP — DARK
+   ───────────────────────────────────────────── */
+
+.dark .member-tooltip {
+    background-color: #152238;
+    border-color: #243b5e;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.dark .member-tooltip__details {
+    background-color: #152238;
+}
+
+.dark .member-tooltip__actions {
+    background-color: #0f1d32;
+    border-color: #1b2d4a;
+}
+
+/* Override divide-x between tooltip action links */
+.dark .member-tooltip__actions > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .member-tooltip__actions a {
+    color: #8db3d9;
+}
+
+.dark .member-tooltip__actions a:hover {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D23. PROFILE — DARK
+   ───────────────────────────────────────────── */
+
+.dark .profile-grid > div:first-child {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    color: #b8d1eb;
+    box-shadow: none;
+}
+
+.dark .profile-grid > div:last-child:not(.item-list) {
+    background-color: #0f1d32;
+    box-shadow: none;
+}
+
+/* Override divide-x divide-primary-100 between profile columns */
+.dark .profile-grid > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .profile-grid > .item-list {
+    background-color: #0f1d32;
+}
+
+.dark .profile-grid > .item-list .signature {
+    background-color: #0f1d32;
+}
+
+.dark .profile-details__avatar {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D24. DATA GRID — DARK
+   ───────────────────────────────────────────── */
+
+.dark .data-grid {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-primary-100 on data-grid rows */
+.dark .data-grid > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .data-grid__header {
+    background: linear-gradient(to bottom, #1b2d4a, #152238);
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+/* Override divide-x between header columns */
+.dark .data-grid__header > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-x divide-primary-100 between row columns */
+.dark .data-grid__row > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .data-grid__row > div {
+    background-color: #111e30;
+    box-shadow: none;
+    border-color: #1b2d4a;
+}
+
+.dark .data-grid__row + .data-grid__row > div {
+    border-top-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D25. FORM ROW — DARK
+   ───────────────────────────────────────────── */
+
+.dark .formrow {
+    background-color: #0f1d32;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+/* Override divide-x divide-primary-100 between form row columns */
+.dark .formrow > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .formrow > div:first-child {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .formrow > div:last-child {
+    background-color: #111e30;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D26. MODERATED POSTS — DARK
+   ───────────────────────────────────────────── */
+
+/* Override divide-y divide-primary-200 between moderated posts */
+.dark .panel--moderated-posts .panel__content > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-x between moderated post detail columns */
+.dark .moderated-post__details > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .moderated-post__details > div {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .moderated-post__reason {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .moderated-post__content {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+.dark .moderated-post__meta {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D27. MODERATOR ACTIONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .moderator-actions {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D28. EDITOR — DARK
+   ───────────────────────────────────────────── */
+
+.dark .editor-emoticons {
+    background-color: #152238;
+    border-color: #243b5e;
+}
+
+.dark .editor-emoticons__header {
+    background-color: #1b2d4a;
+    border-color: #243b5e;
+    color: #7a8ba3;
+    box-shadow: none;
+}
+
+.dark .editor-preview {
+    border-color: #243b5e;
+    background-color: #0f1d32;
+    color: #cbd5e1;
+}
+
+
+/* ─────────────────────────────────────────────
+   D29. SEARCH — DARK
+   ───────────────────────────────────────────── */
+
+.dark .search-input {
+    background-color: #0f1d32;
+}
+
+
+/* ─────────────────────────────────────────────
+   D30. MODAL — DARK
+   ───────────────────────────────────────────── */
+
+.dark .modal-backdrop > div {
+    background-color: #070e1a;
+    opacity: 0.85;
+}
+
+.dark .modal-container {
+    background-color: #152238;
+    border: 1px solid #243b5e;
+}
+
+
+/* ─────────────────────────────────────────────
+   D31. SWITCH — DARK
+   ───────────────────────────────────────────── */
+
+.dark .switch--active {
+    background-color: #60a5fa;
+}
+
+.dark .switch--inactive {
+    background-color: #243b5e;
+}
+
+
+/* ─────────────────────────────────────────────
+   D32. GUEST / AUTH — DARK
+   ───────────────────────────────────────────── */
+
+.dark .guest-layout {
+    background-color: #0a1628;
+}
+
+.dark .guest-layout__container {
+    background-color: #0f1d32;
+    border: 1px solid #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D33. BOARD ACTIONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .board-actions {
+    color: #7a8ba3;
+}
+
+.dark .board-actions__theme-selector .selected-theme {
+    color: #3d6291;
+}
+
+.dark .board-actions__time svg {
+    color: #3d6291;
+}
+
+.dark .board-actions__time a {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D34. COOKIE CONSENT — DARK
+   ───────────────────────────────────────────── */
+
+.dark .cookie-consent__inner {
+    background-color: #152238;
+    border-color: #243b5e;
+}
+
+.dark .cookie-consent__title {
+    color: #e0ecf7;
+}
+
+.dark .cookie-consent__description {
+    color: #7a8ba3;
+}
+
+.dark .cookie-consent__btn--accept {
+    background-color: #60a5fa;
+    color: #0a1628;
+}
+
+.dark .cookie-consent__btn--reject {
+    background-color: #1b2d4a;
+    color: #8db3d9;
+}
+
+.dark .cookie-consent__option {
+    background-color: #0f1d32;
+}
+
+.dark .cookie-consent__link {
+    color: #8db3d9;
+}
+
+.dark .cookie-consent__link:hover {
+    color: #60a5fa;
+}
+
+.dark .cookie-consent__btn--preferences {
+    color: #7a8ba3;
+}
+
+.dark .cookie-consent__btn--preferences:hover {
+    color: #e0ecf7;
+}
+
+.dark .cookie-consent__option-name {
+    color: #e0ecf7;
+}
+
+.dark .cookie-consent__option-desc {
+    color: #7a8ba3;
+}
+
+.dark .cookie-consent__checkbox {
+    border-color: #3d6291;
+}
+
+
+/* ─────────────────────────────────────────────
+   D35. STATS LINKS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .stats-links {
+    color: #7a8ba3;
+}
+
+.dark .stats-links__divider {
+    color: #1b2d4a;
+}
+
+.dark .stats-links a {
+    color: #8db3d9;
+}
+
+.dark .stats-links a:hover {
+    color: #60a5fa;
+}
+
+
+/* ─────────────────────────────────────────────
+   D36. BOARD STATS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .stats {
+    background-color: #111e30;
+    color: #8db3d9;
+}
+
+.dark .stats-users {
+    background-color: #111e30;
+}
+
+.dark .stats-users__userlist {
+    background-color: #111e30;
+}
+
+.dark .stats-users__groups {
+    border-color: #1b2d4a;
+    background-color: #111e30;
+}
+
+.dark .panel--board-stats .panel__content,
+.dark .panel--users-online .panel__content,
+.dark .panel--recently-online .panel__content {
+    background-color: #111e30;
+}
+
+.dark .panel--board-stats .panel__sub-header,
+.dark .panel--users-online .panel__sub-header,
+.dark .panel--recently-online .panel__sub-header {
+    background-color: #152238;
+    border-bottom: 1px solid #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D37. CONVERSATIONS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .conversation {
+    background-color: #0f1d32;
+}
+
+.dark .conversation-item {
+    background-color: #111e30;
+    box-shadow: none;
+}
+
+.dark .conversation-item--current {
+    background-color: rgba(96, 165, 250, 0.08);
+}
+
+/* Conversation input (same structure as shoutbox) */
+.dark .conversation-input-container {
+    background-color: #152238;
+    border-color: #1b2d4a;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D38. WELCOME MESSAGE — DARK
+   ───────────────────────────────────────────── */
+
+.dark .welcome-message {
+    background-color: #152238;
+    border-color: #243b5e;
+}
+
+
+/* ─────────────────────────────────────────────
+   D39. ALERT BANNER — DARK
+   ───────────────────────────────────────────── */
+
+.dark .alert-banner {
+    background-color: #1b2d4a;
+    color: #e0ecf7;
+}
+
+
+/* ─────────────────────────────────────────────
+   D40. SKIP LINKS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .skip-link {
+    background-color: #60a5fa;
+    color: #0a1628;
+}
+
+.dark .skip-link:focus {
+    background-color: #38bdf8;
+}
+
+
+/* ─────────────────────────────────────────────
+   D41. MULTIQUOTE — DARK
+   ───────────────────────────────────────────── */
+
+/* Override divide-y divide-primary-200 between quote rows */
+.dark .quotes-list > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+.dark .quotes-list__row {
+    background-color: #152238;
+    box-shadow: none;
+}
+
+.dark .quote-author {
+    color: #b8d1eb;
+}
+
+
+/* ─────────────────────────────────────────────
+   D42. PROSE / POST CONTENT — DARK
+   ───────────────────────────────────────────── */
+
+.dark .content {
+    --tw-prose-body: #cbd5e1;
+    --tw-prose-headings: #e0ecf7;
+    --tw-prose-lead: #8db3d9;
+    --tw-prose-links: #60a5fa;
+    --tw-prose-bold: #e0ecf7;
+    --tw-prose-counters: #7a8ba3;
+    --tw-prose-bullets: #3d6291;
+    --tw-prose-hr: #1b2d4a;
+    --tw-prose-quotes: #8db3d9;
+    --tw-prose-quote-borders: #243b5e;
+    --tw-prose-captions: #7a8ba3;
+    --tw-prose-code: #8db3d9;
+    --tw-prose-pre-code: #cbd5e1;
+    --tw-prose-pre-bg: #152238;
+    --tw-prose-th-borders: #243b5e;
+    --tw-prose-td-borders: #1b2d4a;
+}
+
+.dark .reply table {
+    border-color: #1b2d4a;
+}
+
+.dark .reply th {
+    background-color: #152238;
+    color: #b8d1eb;
+    box-shadow: none;
+}
+
+.dark .reply tr,
+.dark .reply td,
+.dark .reply th {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D43. EMPTY STATES — DARK
+   ───────────────────────────────────────────── */
+
+.dark .empty-message {
+    background-color: rgba(21, 34, 56, 0.5);
+    color: #3d6291;
+    box-shadow: none;
+}
+
+
+/* ─────────────────────────────────────────────
+   D44. ITEM / OPTION LISTS — DARK
+   ───────────────────────────────────────────── */
+
+.dark .item-list {
+    border-color: #1b2d4a;
+}
+
+/* Override divide-y divide-primary-100 between list items */
+.dark .item-list > :not([hidden]) ~ :not([hidden]) {
+    border-color: #1b2d4a;
+}
+
+
+/* ─────────────────────────────────────────────
+   D45. AUTH / LOGIN — DARK
+   ───────────────────────────────────────────── */
+
+.dark .login-with-social {
+    border-color: #1b2d4a;
+}
+
+.dark .auth-intro {
+    color: #7a8ba3;
+}
+
+.dark .auth-options label span {
+    color: #7a8ba3;
+}
+
+
+/* ─────────────────────────────────────────────
+   D46. HELP — DARK
+   ───────────────────────────────────────────── */
+
+.dark .help-page .description {
+    color: #7a8ba3;
+}
+
+.dark .help-text {
+    color: #7a8ba3;
+}
+
+
+/* ─────────────────────────────────────────────
+   D47. MISC — DARK
+   ───────────────────────────────────────────── */
+
+.dark .saved-message {
+    color: #7a8ba3;
+}
+
+.dark .tippy-box[data-theme~='user'] {
+    color: #7a8ba3;
+}
+
+.dark .pagination__windowed__label {
+    color: #7a8ba3;
+}
+
+.dark .forum__empty,
+.dark .forum__hits {
+    color: #7a8ba3;
+}
+
+/* Dropdown focus state */
+.dark div.dropdown .dropdown__content a.dropdown__link:focus {
+    background-color: #1b2d4a;
+}
+
+/* Pagination active state */
+.dark a.pagination-link:active {
+    color: #60a5fa;
+}
